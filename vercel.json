@@ -2,5 +2,12 @@
   "buildCommand": null,
   "installCommand": null,
   "framework": null,
-  "outputDirectory": "."
+  "outputDirectory": ".",
+  "redirects": [
+    {
+      "source": "/writing/baconhead.html",
+      "destination": "/projects/baconhead.html",
+      "permanent": true
+    }
+  ]
 }

@@ -18,30 +18,13 @@ body {
   font-family: "Times New Roman", Times, serif;
   min-height: 100vh;
   min-height: 100svh;
-  overflow: hidden;
   position: relative;
   display: flex;
   flex-direction: column;
-  justify-content: center;
-  padding-bottom: 25vh;
-}
-
-@media (min-width: 700px) {
-  body {
-    overflow-x: hidden;
-    overflow-y: visible;
-    padding-bottom: 0;
-  }
 }
 
 html {
-  overflow: hidden;
-}
-
-@media (min-width: 700px) {
-  html {
-    overflow: visible;
-  }
+  overflow-x: hidden;   /* the mountain images are wider than the screen */
 }
 
 .bg {
@@ -101,11 +84,17 @@ main {
   text-align: left;
   font-size: 14px;
   line-height: 1.3;
+  /* fixed top padding (not vertical centering) so the name + nav don't move between pages */
+  flex: 1;
+  display: flex;
+  flex-direction: column;
+  padding-top: 21vh;
+  padding-bottom: 8vh;
 }
 
 @media (min-width: 700px) {
   main {
-    padding: 80px 43px;
+    padding: 31vh 43px 12vh;
     font-size: 18px;
     line-height: 1.25;
   }
@@ -114,6 +103,7 @@ main {
 @media (min-width: 1280px) {
   main {
     font-size: 20px;
+    padding-bottom: 20vh;   /* clears the fixed webring */
   }
 }
 

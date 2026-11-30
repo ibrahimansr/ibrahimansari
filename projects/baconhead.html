@@ -17,7 +17,7 @@
     /* ponytail: posts scroll; the about page's centered/no-scroll layout doesn't fit long text */
     html, body { overflow: visible; }
     body { display: block; padding-bottom: 0; }
-    main { padding-top: 64px; padding-bottom: 96px; }
+    main { display: block; padding-bottom: 96px; }   /* same top as the other pages, so the name doesn't move */
     h2 { font-weight: normal; font-size: 1.15em; margin: 2em 0 0.6em; }
     figure { margin: 1.5em 0; }
     figure img, figure video { width: 100%; display: block; }
@@ -29,7 +29,7 @@
 <body>
   <main>
     <h1>Ibrahim Ansari</h1>
-    <p class="nav"><a href="/">about</a><a class="on" href="/writing.html">writing</a></p>
+    <p class="nav"><a href="/">about</a><a href="/writing.html">writing</a><a class="on" href="/projects.html">projects</a></p>
 
     <h1>baconhead</h1>
 
