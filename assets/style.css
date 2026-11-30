@@ -103,7 +103,6 @@ main {
 @media (min-width: 1280px) {
   main {
     font-size: 20px;
-    padding-bottom: 20vh;   /* clears the fixed webring */
   }
 }
 
@@ -231,28 +230,6 @@ h1 {
 @media (min-width: 700px) {
   .inspo {
     margin-top: 1.5em;
-  }
-}
-
-.webring {
-  margin-top: 1em;
-  display: flex;
-  justify-content: center;
-  zoom: 0.45;
-  z-index: 2;
-  pointer-events: auto;
-}
-
-@media (min-width: 1280px) {
-  .webring {
-    position: fixed;
-    left: 50%;
-    bottom: 110px;
-    margin-top: 0;
-    display: block;
-    zoom: 1;
-    transform: translateX(-50%) scale(0.55);
-    transform-origin: bottom center;
   }
 }
 
