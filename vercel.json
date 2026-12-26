@@ -5,9 +5,14 @@
   "outputDirectory": ".",
   "redirects": [
     {
-      "source": "/writing/baconhead.html",
-      "destination": "/projects/baconhead.html",
-      "permanent": true
+      "source": "/projects.html",
+      "destination": "/writing.html",
+      "permanent": false
+    },
+    {
+      "source": "/projects/baconhead.html",
+      "destination": "/writing/baconhead.html",
+      "permanent": false
     }
   ]
 }

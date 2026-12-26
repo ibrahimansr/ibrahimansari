@@ -88,13 +88,13 @@ main {
   flex: 1;
   display: flex;
   flex-direction: column;
-  padding-top: 21vh;
+  padding-top: 17vh;
   padding-bottom: 8vh;
 }
 
 @media (min-width: 700px) {
   main {
-    padding: 31vh 43px 12vh;
+    padding: 25vh 43px 12vh;
     font-size: 18px;
     line-height: 1.25;
   }
